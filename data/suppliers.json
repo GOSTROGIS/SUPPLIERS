@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-03",
  "region": "British Columbia, Canada",
- "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets \u2014 large nationals may run additional small counters.",
+ "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets — large nationals may run additional small counters.",
  "suppliers": [
   {
    "id": "abb-canada-electrification",
@@ -25,7 +25,7 @@
      "city": "Burnaby"
     }
    ],
-   "phone": "",
+   "phone": "n/a",
    "website": "https://new.abb.com/ca",
    "notes": "Manufacturer selling direct to industrial/commercial accounts as well as through distribution; BC sales and service office in Burnaby",
    "source": "https://new.abb.com/ca"
@@ -228,7 +228,7 @@
      "city": "Victoria"
     }
    ],
-   "phone": "",
+   "phone": "n/a",
    "website": "https://www.sheret.com",
    "notes": "BC-owned and family/employee-owned since 1892; about 25 locations across BC, head office in Victoria",
    "source": "https://www.sheret.com"
@@ -360,7 +360,7 @@
    ],
    "phone": "604-502-9122",
    "website": "https://www.bartlegibson.com",
-   "notes": "Founded 1944; Western Canada plumbing/heating wholesaler with a full electrical division \u2014 one of the few suppliers covering both trades; phone shown is the Surrey branch",
+   "notes": "Founded 1944; Western Canada plumbing/heating wholesaler with a full electrical division — one of the few suppliers covering both trades; phone shown is the Surrey branch",
    "source": "https://www.bartlegibson.com"
   },
   {
@@ -956,7 +956,7 @@
     }
    ],
    "phone": "604-944-9222",
-   "website": "",
+   "website": "n/a",
    "notes": "Commercial HVAC equipment distributor on manufacturers' BC distributor lists; no company website confirmed",
    "source": ""
   },
@@ -1087,7 +1087,7 @@
    ],
    "phone": "778-588-7635",
    "website": "https://www.nee.ca",
-   "notes": "National distributor of propane, petroleum and heating equipment; HQ listed as Port Coquitlam by the BBB (one source says Mississauga, ON \u2014 confirm before outreach)",
+   "notes": "National distributor of propane, petroleum and heating equipment; HQ listed as Port Coquitlam by the BBB (one source says Mississauga, ON — confirm before outreach)",
    "source": "https://www.nee.ca"
   },
   {
@@ -1272,8 +1272,8 @@
      "city": "Surrey"
     }
    ],
-   "phone": "",
-   "website": "",
+   "phone": "n/a",
+   "website": "n/a",
    "notes": "Sheet-metal/HVAC specialist with Surrey and Burnaby counters, verified via a manufacturer's BC dealer list; website/phone not confirmed",
    "source": ""
   },

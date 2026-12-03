@@ -64,3 +64,5 @@ behind trade logins (Nedco, Westburne, Wolseley, Graybar, Guillevin,
 EECOL, Texcan, Bartle & Gibson, Master Group, Sinclair, EMCO, Noble BC)
 carry catalogue data only where it is public — their price fields stay
 null rather than guessed.
+
+Missing-data convention: where a supplier does not publish a value (website, phone, brand, MOQ, pack quantity, stock), the record carries **n/a** — never a blank filled by guessing, and never an estimated price. Prices themselves stay numeric or null in the data so estimate math is never handed text.
