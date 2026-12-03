@@ -39,3 +39,28 @@ directory here and every SlipCurve install sees it on its next open, with no dep
 - EMCO divisions that trade under their own names and counters (Noble BC,
   Independent Supply, Westlund, Universal Supply) are separate records on purpose:
   an estimator calls the counter, not the parent.
+
+## Catalogue scrapes (prices)
+
+`scrapers/` holds one scraper per supplier whose catalogue is publicly
+readable; `data/items/<supplier-id>.json` is what each publishes, and
+`data/items-index.json` maps supplier ids to their items files. SlipCurve
+Estimating reads the index and the items files live (Force Refresh in the
+Suppliers tab re-reads them), landing each product as a `supplierItem`
+with sku, name, brand, unit, price, currency, moq, packQty, image, url,
+category, stock and fetchedAt.
+
+- `ameleco` — full catalogue from public listings (price + stock). Complete.
+- `gescan` — full catalogue with public prices via sitemap + JSON-LD;
+  resumable, advances in slices (`scrapers/state/gescan.json`).
+- `refrigerative-supply-limited-rsl` — Shopify JSON; resumable slices.
+
+Run locally: `node scrapers/run.js <id|all> [slice]`. In GitHub Actions
+("Catalogue scrapes") the same runner advances weekly and on manual
+dispatch, committing results back here.
+
+Prices are recorded exactly as published. Suppliers that gate prices
+behind trade logins (Nedco, Westburne, Wolseley, Graybar, Guillevin,
+EECOL, Texcan, Bartle & Gibson, Master Group, Sinclair, EMCO, Noble BC)
+carry catalogue data only where it is public — their price fields stay
+null rather than guessed.

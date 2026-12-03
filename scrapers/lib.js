@@ -1,0 +1,58 @@
+/* Shared helpers for the SUPPLIERS catalogue scrapers.
+   Plain Node (>=18), no dependencies: global fetch + regex/string parsing.
+   Every scraper writes data/items/<supplier-id>.json in the feed shape and
+   refreshes data/items-index.json. Prices are recorded exactly as
+   published; a supplier that does not publish a price yields price: null —
+   never an estimate. */
+"use strict";
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.join(__dirname, "..");
+const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchText(url, opts = {}) {
+  const resp = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html,application/json,*/*" }, redirect: "follow", ...opts });
+  if (!resp.ok) throw new Error(url + " answered " + resp.status);
+  return resp.text();
+}
+async function fetchJSON(url, opts = {}) {
+  const t = await fetchText(url, opts);
+  return JSON.parse(t);
+}
+function unescapeHtml(s) {
+  return String(s || "").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").trim();
+}
+function money(s) {
+  if (s == null) return null;
+  const m = String(s).replace(/[$,\s]/g, "");
+  const n = parseFloat(m);
+  return Number.isFinite(n) ? n : null;
+}
+/* writeItems(supplierId, items) — dedupe by sku (falling back to name+url),
+   sort by name, write the items file and the index entry. */
+function writeItems(supplierId, items, sourceNote) {
+  const seen = new Map();
+  for (const it of items) {
+    if (!it || !it.name) continue;
+    const key = (it.sku || "") + "|" + (it.url || it.name);
+    if (!seen.has(key)) seen.set(key, it);
+  }
+  const list = [...seen.values()].sort((a, b) => a.name.localeCompare(b.name));
+  const fetchedAt = new Date().toISOString();
+  const file = { supplier: supplierId, fetchedAt, count: list.length, note: sourceNote || "", items: list };
+  const rel = "data/items/" + supplierId + ".json";
+  fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(file, null, 1));
+  const idxPath = path.join(ROOT, "data/items-index.json");
+  let idx = { generated: "", suppliers: {} };
+  try { idx = JSON.parse(fs.readFileSync(idxPath, "utf8")); } catch (_e) {}
+  idx.generated = fetchedAt.slice(0, 10);
+  idx.suppliers = idx.suppliers || {};
+  idx.suppliers[supplierId] = { count: list.length, file: rel, updated: fetchedAt };
+  fs.writeFileSync(idxPath, JSON.stringify(idx, null, 1));
+  console.log(supplierId + ": wrote " + list.length + " items -> " + rel);
+  return list.length;
+}
+module.exports = { fetchText, fetchJSON, sleep, unescapeHtml, money, writeItems, ROOT };
