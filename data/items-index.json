@@ -5,6 +5,11 @@
    "count": 2383,
    "file": "data/items/ameleco.json",
    "updated": "2026-12-03T21:22:20.886Z"
+  },
+  "gescan": {
+   "count": 25,
+   "file": "data/items/gescan.json",
+   "updated": "2026-12-03T21:42:54.297Z"
   }
  }
 }

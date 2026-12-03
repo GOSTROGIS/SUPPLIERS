@@ -27,7 +27,18 @@ function saveState(s) {
 function loadExisting() {
   try { return JSON.parse(fs.readFileSync(ITEMS_PATH, "utf8")).items || []; } catch (_e) { return []; }
 }
-async function allProductUrls() {
+/* JZ Electric's work first: panel/service gear, wire, conduit, devices,
+   lighting, EV and heat-pump electrical — those shards crawl before
+   plumbing-adjacent and specialty categories. */
+const PRIORITY = ["loadcentre", "breaker", "panel", "conduit", "wire", "cable", "raceway", "receptacle", "switch", "lighting", "lamp", "ev-", "charger", "disconnect", "fuse", "heating", "device", "box"];
+function priorityOf(url) {
+  const u = url.toLowerCase();
+  let best = 99;
+  PRIORITY.forEach((k, i) => { if (u.includes(k) && i < best) best = i; });
+  return best;
+}
+async function allProductUrls(state) {
+  if (Array.isArray(state.urls) && state.urls.length) return state.urls;
   const idx = await fetchText("https://www.gescan.com/sitemaps/sitemap.xml");
   const shards = [...idx.matchAll(/<loc>([^<]*productssitemap[^<]*)<\/loc>/g)].map((m) => m[1]);
   const urls = [];
@@ -36,7 +47,11 @@ async function allProductUrls() {
     for (const m of xml.matchAll(/<loc>([^<]*)<\/loc>/g)) urls.push(m[1]);
     await sleep(200);
   }
-  return [...new Set(urls)];
+  const deduped = [...new Set(urls)];
+  deduped.sort((a, b) => priorityOf(a) - priorityOf(b));
+  state.urls = deduped;
+  saveState(state);
+  return deduped;
 }
 function parseProduct(html, url) {
   const m = html.match(/<script type="application\/ld&#x2B;json">([\s\S]*?)<\/script>/);
@@ -65,7 +80,7 @@ function parseProduct(html, url) {
 async function run(slice) {
   const take = slice || 300;
   const state = loadState();
-  const urls = await allProductUrls();
+  const urls = await allProductUrls(state);
   const todo = urls.filter((u) => !state.done[u]);
   console.log("gescan: " + urls.length + " product URLs, " + todo.length + " remaining, taking " + Math.min(take, todo.length));
   const items = loadExisting();
