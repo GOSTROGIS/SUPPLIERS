@@ -1,0 +1,34 @@
+name: Catalogue scrapes
+on:
+  workflow_dispatch:
+    inputs:
+      supplier:
+        description: "Scraper to run"
+        type: choice
+        options: [all, ameleco, gescan, refrigerative-supply-limited-rsl]
+        default: all
+      slice:
+        description: "Max product pages this run (resumable scrapers)"
+        type: string
+        default: "800"
+  schedule:
+    - cron: "17 9 * * 1"
+permissions:
+  contents: write
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run scrapers
+        run: node scrapers/run.js "${{ inputs.supplier || 'all' }}" "${{ inputs.slice || '800' }}"
+      - name: Commit catalogue updates
+        run: |
+          git config user.name "suppliers-bot"
+          git config user.email "suppliers-bot@users.noreply.github.com"
+          git add data scrapers/state
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Catalogue scrape $(date -u +%F)" && git push; fi
