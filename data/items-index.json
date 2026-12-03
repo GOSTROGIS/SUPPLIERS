@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:42:54.297Z",
+ "generated": "2026-12-03",
  "suppliers": {
   "ameleco": {
    "count": 2383,
@@ -15,6 +15,11 @@
    "count": 25,
    "file": "data/items/gescan-division-of-sonepar-canada.json",
    "updated": "2026-12-03T21:42:54.297Z"
+  },
+  "refrigerative-supply-limited-rsl": {
+   "count": 30,
+   "file": "data/items/refrigerative-supply-limited-rsl.json",
+   "updated": "2026-12-03T22:00:30.371Z"
   }
  }
 }
