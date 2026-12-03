@@ -10,6 +10,11 @@
    "count": 25,
    "file": "data/items/gescan.json",
    "updated": "2026-12-03T21:42:54.297Z"
+  },
+  "eb-horsman-son": {
+   "count": 72,
+   "file": "data/items/eb-horsman-son.json",
+   "updated": "2026-12-03T21:49:54.998Z"
   }
  }
 }
