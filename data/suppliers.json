@@ -1,0 +1,1781 @@
+{
+ "generated": "2026-12-03",
+ "region": "British Columbia, Canada",
+ "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets \u2014 large nationals may run additional small counters.",
+ "suppliers": [
+  {
+   "id": "abb-canada-electrification",
+   "name": "ABB Canada (Electrification)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "distribution equipment",
+    "controls",
+    "automation",
+    "motor control",
+    "EV chargers"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Montreal, QC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "",
+   "website": "https://new.abb.com/ca",
+   "notes": "Manufacturer selling direct to industrial/commercial accounts as well as through distribution; BC sales and service office in Burnaby",
+   "source": "https://new.abb.com/ca"
+  },
+  {
+   "id": "airtek-canada-inc",
+   "name": "Airtek Canada Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Richmond"
+    }
+   ],
+   "phone": "604-370-5676",
+   "website": "https://greehvac.ca",
+   "notes": "Canadian distributor for GREE HVAC equipment; BC distribution centre in Richmond",
+   "source": "https://greehvac.ca"
+  },
+  {
+   "id": "albrite-lighting-an-e-b-horsman-son-divi",
+   "name": "Albrite Lighting (an E.B. Horsman & Son division)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "lighting",
+    "lighting controls"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Langley, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "604-292-4820",
+   "website": "https://albritelighting.com",
+   "notes": "Lighting-specialist division of E.B. Horsman & Son; showrooms in Burnaby and Victoria; phone shown is Burnaby",
+   "source": "https://albritelighting.com"
+  },
+  {
+   "id": "ameleco",
+   "name": "AMELECO",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "lighting",
+    "distribution equipment",
+    "circuit breakers",
+    "conduit"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Port Coquitlam"
+    }
+   ],
+   "phone": "778-296-2570",
+   "website": "https://www.ameleco.com",
+   "notes": "BC-based independent one-stop electrical supplier; known for breaker inventory and custom cable cutting; phone shown is the Richmond branch",
+   "source": "https://www.ameleco.com"
+  },
+  {
+   "id": "amre-supply",
+   "name": "AMRE Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "plumbing",
+    "appliance parts",
+    "MRO/janitorial"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-575-9727",
+   "website": "https://www.amresupply.com",
+   "notes": "Parts-focused wholesaler operated by Wolseley Canada",
+   "source": "https://www.amresupply.com"
+  },
+  {
+   "id": "andrew-sheret-limited",
+   "name": "Andrew Sheret Limited",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "hydronics",
+    "waterworks",
+    "fire protection"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "21",
+    "33"
+   ],
+   "hq": "Victoria, BC",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Campbell River"
+    },
+    {
+     "city": "Castlegar"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Courtenay"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Parksville"
+    },
+    {
+     "city": "Penticton"
+    },
+    {
+     "city": "Port Coquitlam"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Vernon"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "",
+   "website": "https://www.sheret.com",
+   "notes": "BC-owned and family/employee-owned since 1892; about 25 locations across BC, head office in Victoria",
+   "source": "https://www.sheret.com"
+  },
+  {
+   "id": "b-a-robinson-co-ltd-robinson-robinson-supply",
+   "name": "B.A. Robinson Co. Ltd. (ROBINSON / Robinson Supply)",
+   "trades": [
+    "mechanical",
+    "electrical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "hydronics",
+    "pipe & fittings"
+   ],
+   "divisions": [
+    "26",
+    "22",
+    "23"
+   ],
+   "hq": "Winnipeg, MB",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Penticton"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    }
+   ],
+   "phone": "604-909-4601",
+   "website": "https://www.barobinson.com",
+   "notes": "Founded 1936; owned by Reece Canada; also carries electrical and lighting; phone shown is the Burnaby branch",
+   "source": "https://www.barobinson.com"
+  },
+  {
+   "id": "bartle-gibson-co-ltd",
+   "name": "Bartle & Gibson Co. Ltd.",
+   "trades": [
+    "mechanical",
+    "electrical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "hydronics",
+    "pipe & fittings",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "wire & cable",
+    "controls"
+   ],
+   "divisions": [
+    "21",
+    "22",
+    "23",
+    "26"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Courtenay"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Maple Ridge"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "North Vancouver"
+    },
+    {
+     "city": "Port Coquitlam"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Saanich"
+    },
+    {
+     "city": "Salmon Arm"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "West Kelowna"
+    },
+    {
+     "city": "Whistler"
+    }
+   ],
+   "phone": "604-502-9122",
+   "website": "https://www.bartlegibson.com",
+   "notes": "Founded 1944; Western Canada plumbing/heating wholesaler with a full electrical division \u2014 one of the few suppliers covering both trades; phone shown is the Surrey branch",
+   "source": "https://www.bartlegibson.com"
+  },
+  {
+   "id": "carrier-enterprise-canada-lp-incl-wwg-totali",
+   "name": "Carrier Enterprise Canada LP (incl. WWG Totaline)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "refrigeration"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "USA (Watsco Inc. subsidiary)",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-571-6200",
+   "website": "https://www.carrierenterprise.com",
+   "notes": "Carrier HVAC/R parts wholesaler; the Vancouver store trades as WWG Totaline (604-876-9278)",
+   "source": "https://www.carrierenterprise.com"
+  },
+  {
+   "id": "city-electric-supply-ces-canada",
+   "name": "City Electric Supply (CES Canada)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "tools"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Dallas, TX, USA",
+   "locations": [
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "West Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    }
+   ],
+   "phone": "250-868-0818",
+   "website": "https://www.cityelectricsupply.ca",
+   "notes": "Canadian arm of the City Electrical Factors group; some BC branches formerly Torbram Electric Supply; phone shown is the Kelowna branch",
+   "source": "https://www.cityelectricsupply.ca"
+  },
+  {
+   "id": "domino-high-voltage-supply-inc",
+   "name": "Domino High-Voltage Supply Inc.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "utility",
+    "distribution equipment",
+    "wire & cable",
+    "high-voltage equipment"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Maple Ridge"
+    }
+   ],
+   "phone": "905-909-1406",
+   "website": "https://www.dominohighvoltage.com",
+   "notes": "Utility/high-voltage supply specialist; BC branch at 20800 Lougheed Hwy, Maple Ridge; phone shown is head office",
+   "source": "https://www.dominohighvoltage.com"
+  },
+  {
+   "id": "e-b-horsman-son",
+   "name": "E.B. Horsman & Son",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "controls",
+    "automation",
+    "datacom",
+    "tools",
+    "EV chargers"
+   ],
+   "divisions": [
+    "26",
+    "27"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Campbell River"
+    },
+    {
+     "city": "Courtenay"
+    },
+    {
+     "city": "Duncan"
+    },
+    {
+     "city": "Parksville"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Penticton"
+    },
+    {
+     "city": "Vernon"
+    },
+    {
+     "city": "Dawson Creek"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Williams Lake"
+    }
+   ],
+   "phone": "778-545-9916",
+   "website": "https://ebhorsman.com",
+   "notes": "BC-headquartered, founded 1900, employee-owned independent; largest independent electrical distributor in Western Canada (toll-free 888-467-7626)",
+   "source": "https://ebhorsman.com"
+  },
+  {
+   "id": "ecco-supply",
+   "name": "ECCO Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "ventilation",
+    "sheet metal"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-594-4548",
+   "website": "https://www.eccosupply.ca",
+   "notes": "HVAC distributor and sheet-metal manufacturer founded 1960; corporate office in Surrey; phone shown is the Surrey branch",
+   "source": "https://www.eccosupply.ca"
+  },
+  {
+   "id": "ecs-electrical-cable-supply",
+   "name": "ECS Electrical Cable Supply",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "portable cords",
+    "specialty cable"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-276-9473",
+   "website": "https://www.ecswire.com",
+   "notes": "BC-headquartered wire & cable specialist, Richmond; Victoria branch 250-361-9199; cut-to-length and paralleling services",
+   "source": "https://www.ecswire.com"
+  },
+  {
+   "id": "eecol-electric-a-wesco-company",
+   "name": "EECOL Electric (a Wesco company)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "automation",
+    "utility",
+    "renewable energy"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Calgary, AB",
+   "locations": [
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kitimat"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nelson"
+    },
+    {
+     "city": "North Vancouver"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Smithers"
+    }
+   ],
+   "phone": "250-562-8888",
+   "website": "https://www.eecol.com",
+   "notes": "Founded 1919; unusually strong northern BC footprint; phone shown is the Prince George branch",
+   "source": "https://www.eecol.com"
+  },
+  {
+   "id": "emco-corporation",
+   "name": "EMCO Corporation",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "hydronics",
+    "waterworks",
+    "pipe & fittings",
+    "industrial"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "33"
+   ],
+   "hq": "London, ON",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Dawson Creek"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Maple Ridge"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Squamish"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Vernon"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "West Kelowna"
+    },
+    {
+     "city": "Williams Lake"
+    }
+   ],
+   "phone": "1-800-707-3386",
+   "website": "https://www.emco.ca",
+   "notes": "200+ profit centres nationally, founded 1906; parent of Westlund, Independent Supply, Noble BC and Universal Supply divisions",
+   "source": "https://www.emco.ca"
+  },
+  {
+   "id": "freelance-electrical-corp",
+   "name": "Freelance Electrical Corp.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Kelowna, BC",
+   "locations": [
+    {
+     "city": "Kelowna"
+    }
+   ],
+   "phone": "250-861-9194",
+   "website": "https://www.freelanceelectrical.ca",
+   "notes": "Independent electrical wholesaler serving the Okanagan",
+   "source": "https://www.freelanceelectrical.ca"
+  },
+  {
+   "id": "gescan-division-of-sonepar-canada",
+   "name": "Gescan (division of Sonepar Canada)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "controls",
+    "automation"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Calgary, AB",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "North Vancouver"
+    },
+    {
+     "city": "Penticton"
+    },
+    {
+     "city": "Squamish"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Trail"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "Whistler"
+    }
+   ],
+   "phone": "1-877-437-2261",
+   "website": "https://www.gescan.com",
+   "notes": "Sonepar company; BC head office Coquitlam (604-472-7160); roots in GE Supply Canada",
+   "source": "https://www.gescan.com"
+  },
+  {
+   "id": "graybar-canada",
+   "name": "Graybar Canada",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "datacom",
+    "security",
+    "automation"
+   ],
+   "divisions": [
+    "26",
+    "27",
+    "28"
+   ],
+   "hq": "Halifax, NS",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "902-443-8311",
+   "website": "https://www.graybarcanada.com",
+   "notes": "Employee-owned wholesale distributor; Burnaby 604-676-4400, Langley 778-777-2030; phone shown is head office",
+   "source": "https://www.graybarcanada.com"
+  },
+  {
+   "id": "guillevin-international",
+   "name": "Guillevin International",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "controls",
+    "fire safety",
+    "industrial"
+   ],
+   "divisions": [
+    "26",
+    "28"
+   ],
+   "hq": "Montreal, QC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Campbell River"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    }
+   ],
+   "phone": "604-769-0803",
+   "website": "https://www.guillevin.com",
+   "notes": "One of Canada's largest electrical wholesalers; Fire Safety & Industrial division in Coquitlam; phone shown is the Chilliwack branch",
+   "source": "https://www.guillevin.com"
+  },
+  {
+   "id": "hvac-systems-and-solutions-ltd",
+   "name": "HVAC Systems and Solutions Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Port Coquitlam, BC",
+   "locations": [
+    {
+     "city": "Port Coquitlam"
+    }
+   ],
+   "phone": "604-944-9222",
+   "website": "",
+   "notes": "Commercial HVAC equipment distributor on manufacturers' BC distributor lists; no company website confirmed",
+   "source": ""
+  },
+  {
+   "id": "iconix-waterworks",
+   "name": "ICONIX Waterworks",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "waterworks",
+    "wastewater",
+    "pipe & fittings"
+   ],
+   "divisions": [
+    "33"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Courtenay"
+    },
+    {
+     "city": "Duncan"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Vernon"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-455-3500",
+   "website": "https://www.iconixww.com",
+   "notes": "Waterworks/wastewater distributor in the Deschenes Group; HQ Richmond; phone shown is the Langley branch",
+   "source": "https://www.iconixww.com"
+  },
+  {
+   "id": "independent-supply-company-isc",
+   "name": "Independent Supply Company (ISC)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "refrigeration"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Burnaby, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "604-298-4472",
+   "website": "https://www.ischvacr.com",
+   "notes": "HVAC/R wholesaler headquartered in Burnaby; a division of EMCO Corporation since 2012 (toll-free 1-877-778-1818)",
+   "source": "https://www.ischvacr.com"
+  },
+  {
+   "id": "lite-scape-electrical-supply",
+   "name": "Lite-scape Electrical Supply",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "lighting"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Burnaby, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-428-9898",
+   "website": "https://www.lite-scape.com",
+   "notes": "BC-based lighting supply specialist in Burnaby",
+   "source": "https://www.lite-scape.com"
+  },
+  {
+   "id": "national-energy-equipment-inc-nee",
+   "name": "National Energy Equipment Inc. (NEE)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "heating equipment",
+    "propane/petroleum equipment"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Port Coquitlam, BC",
+   "locations": [
+    {
+     "city": "Port Coquitlam"
+    }
+   ],
+   "phone": "778-588-7635",
+   "website": "https://www.nee.ca",
+   "notes": "National distributor of propane, petroleum and heating equipment; HQ listed as Port Coquitlam by the BBB (one source says Mississauga, ON \u2014 confirm before outreach)",
+   "source": "https://www.nee.ca"
+  },
+  {
+   "id": "nedco-division-of-rexel-canada",
+   "name": "Nedco (division of Rexel Canada)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "datacom",
+    "tools",
+    "utility"
+   ],
+   "divisions": [
+    "26",
+    "27"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "North Vancouver"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Vernon"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Kelowna"
+    }
+   ],
+   "phone": "604-899-3810",
+   "website": "https://www.nedco.ca",
+   "notes": "Rexel-owned national distributor; phone shown is the Vancouver branch",
+   "source": "https://www.nedco.ca"
+  },
+  {
+   "id": "noble-noble-bc",
+   "name": "Noble (Noble BC)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "hydronics",
+    "pipe & fittings"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Maple Ridge"
+    },
+    {
+     "city": "Mission"
+    },
+    {
+     "city": "Sechelt"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    }
+   ],
+   "phone": "604-455-2900",
+   "website": "https://noblebc.ca",
+   "notes": "Division of EMCO Corporation created for BC in 2013; HQ and Port Kells warehouse in Surrey",
+   "source": "https://noblebc.ca"
+  },
+  {
+   "id": "noramco",
+   "name": "Noramco",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "datacom",
+    "fiber optic cable",
+    "cable accessories"
+   ],
+   "divisions": [
+    "26",
+    "27"
+   ],
+   "hq": "Coquitlam, BC",
+   "locations": [
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-472-6980",
+   "website": "https://noramco.ca",
+   "notes": "BC-headquartered wire, cable and datacom specialist since 1971; 24/7 emergency line 800-663-8434",
+   "source": "https://noramco.ca"
+  },
+  {
+   "id": "olympic-international-sales-limited",
+   "name": "Olympic International Sales Limited",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "North Vancouver, BC",
+   "locations": [
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "North Vancouver"
+    }
+   ],
+   "phone": "604-986-1400",
+   "website": "https://www.olympicinternational.com",
+   "notes": "HVAC equipment solutions provider founded 1963; wholesale Parts & Supply division in North Vancouver plus a Kelowna location",
+   "source": "https://www.olympicinternational.com"
+  },
+  {
+   "id": "pacaire-hvac-supplies-ltd",
+   "name": "PACAIRE HVAC Supplies Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "sheet metal"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "",
+   "website": "",
+   "notes": "Sheet-metal/HVAC specialist with Surrey and Burnaby counters, verified via a manufacturer's BC dealer list; website/phone not confirmed",
+   "source": ""
+  },
+  {
+   "id": "refrigerative-supply-limited-rsl",
+   "name": "Refrigerative Supply Limited (RSL)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "refrigeration",
+    "HVAC"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Burnaby, BC",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-454-5075",
+   "website": "https://www.rsl.ca",
+   "notes": "Refrigeration-first wholesaler founded 1945; HQ Burnaby, distribution centre in South Surrey; phone shown is the Burnaby South branch",
+   "source": "https://www.rsl.ca"
+  },
+  {
+   "id": "robertson-electric-wholesale-a-sonepar-c",
+   "name": "Robertson Electric Wholesale (a Sonepar company)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "EV chargers"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Vaughan, ON",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-532-0880",
+   "website": "https://www.robertson-electric.com",
+   "notes": "Acquired by Sonepar in 2024; BC HQ in Langley, branch at 19322 34A Ave, Surrey",
+   "source": "https://www.robertson-electric.com"
+  },
+  {
+   "id": "sakura-distributors-inc",
+   "name": "Sakura Distributors Inc.",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "wiring devices"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Prince George, BC",
+   "locations": [
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "250-596-7218",
+   "website": "https://www.sakuracanada.com",
+   "notes": "BC-based independent electrical wholesaler serving the north, with a second location in Surrey",
+   "source": "https://www.sakuracanada.com"
+  },
+  {
+   "id": "sinclair-supply-ltd",
+   "name": "Sinclair Supply Ltd.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "refrigeration",
+    "hydronics",
+    "controls"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-800-661-8724",
+   "website": "https://www.sinclairsupply.ca",
+   "notes": "HVACR wholesaler founded 1946; 17 branches across Western Canada, eight in BC",
+   "source": "https://www.sinclairsupply.ca"
+  },
+  {
+   "id": "texcan-a-sonepar-company",
+   "name": "Texcan (a Sonepar company)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-528-3600",
+   "website": "https://www.texcan.com",
+   "notes": "BC-headquartered in Surrey; one of Canada's largest wire & cable distributors, founded 1978",
+   "source": "https://www.texcan.com"
+  },
+  {
+   "id": "the-master-group",
+   "name": "The Master Group",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "refrigeration",
+    "hydronics"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Boucherville, QC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "West Kelowna"
+    }
+   ],
+   "phone": "1-833-482-2978",
+   "website": "https://www.master.ca",
+   "notes": "Canada's largest independent HVAC-R distributor; Burnaby is its western distribution centre; phone is the western hotline",
+   "source": "https://www.master.ca"
+  },
+  {
+   "id": "tosot-supplies-inc",
+   "name": "TOSOT Supplies Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "hydronics"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Richmond, BC",
+   "locations": [
+    {
+     "city": "Langford"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-888-228-6768",
+   "website": "https://tosot.com",
+   "notes": "Canadian master distributor of TOSOT (a GREE brand) ductless, VRF and air-to-water heat pumps; HQ Richmond, Victoria-area warehouse in Langford",
+   "source": "https://tosot.com"
+  },
+  {
+   "id": "trane-supply",
+   "name": "Trane Supply",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "HVAC",
+    "refrigeration"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Markham, ON",
+   "locations": [
+    {
+     "city": "Burnaby"
+    }
+   ],
+   "phone": "604-473-5650",
+   "website": "https://www.tranesupply.com",
+   "notes": "Trane Technologies' parts and supply store; Burnaby is the BC parts store, with commercial sales offices in Kelowna and Victoria",
+   "source": "https://www.tranesupply.com"
+  },
+  {
+   "id": "universal-supply-co-inc-division-of-emco-cor",
+   "name": "Universal Supply Co. Inc. (division of EMCO Corporation)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "hydronics",
+    "heating"
+   ],
+   "divisions": [
+    "22",
+    "23"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Richmond"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    }
+   ],
+   "phone": "604-543-4300",
+   "website": "https://universalsupply.ca",
+   "notes": "Founded 1940; an EMCO division since 2017, still trading under its own name, with in-house hydronic design services",
+   "source": "https://universalsupply.ca"
+  },
+  {
+   "id": "wesco-distribution-canada",
+   "name": "Wesco Distribution Canada",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "conduit",
+    "datacom",
+    "utility",
+    "tools"
+   ],
+   "divisions": [
+    "26",
+    "27"
+   ],
+   "hq": "Pittsburgh, PA, USA",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Kitimat"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Castlegar"
+    },
+    {
+     "city": "Fort St. John"
+    }
+   ],
+   "phone": "604-299-5566",
+   "website": "https://www.wesco.com/ca",
+   "notes": "Global distributor (absorbed Anixter); strong northern/interior BC utility coverage; phone shown is the Burnaby branch",
+   "source": "https://www.wesco.com/ca"
+  },
+  {
+   "id": "westburne-division-of-rexel-canada",
+   "name": "Westburne (division of Rexel Canada)",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "wire & cable",
+    "distribution equipment",
+    "lighting",
+    "controls",
+    "automation",
+    "datacom"
+   ],
+   "divisions": [
+    "26",
+    "27"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Victoria"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Kitimat"
+    }
+   ],
+   "phone": "604-205-2700",
+   "website": "https://www.westburne.ca",
+   "notes": "Rexel-owned national distributor; more BC branches than individually listed here; phone shown is the Burnaby branch",
+   "source": "https://www.westburne.ca"
+  },
+  {
+   "id": "westlund-industrial-supply-division-of-emco-",
+   "name": "Westlund Industrial Supply (division of EMCO Corp.)",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "pipe & fittings",
+    "valves",
+    "industrial"
+   ],
+   "divisions": [
+    "23"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kitimat"
+    },
+    {
+     "city": "Surrey"
+    }
+   ],
+   "phone": "604-882-5972",
+   "website": "https://westlundpvf.com",
+   "notes": "Industrial pipe/valve/fitting specialist founded 1960; EMCO's industrial PVF arm; phone shown is the Surrey branch",
+   "source": "https://westlundpvf.com"
+  },
+  {
+   "id": "wolseley-canada-inc",
+   "name": "Wolseley Canada Inc.",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "refrigeration",
+    "hydronics",
+    "waterworks",
+    "pipe & fittings",
+    "fire protection"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "21",
+    "33"
+   ],
+   "hq": "Burlington, ON",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Duncan"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "250-563-7754",
+   "website": "https://www.wolseleyexpress.com",
+   "notes": "Canada's largest plumbing/HVAC-R wholesaler (Ferguson group); phone shown is the Prince George branch",
+   "source": "https://www.wolseleyexpress.com"
+  }
+ ]
+}
