@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 const { fetchText, sleep, unescapeHtml, writeItems, ROOT } = require("./lib");
 
-const ID = "gescan";
+const ID = "gescan-division-of-sonepar-canada";
 const STATE_PATH = path.join(ROOT, "scrapers", "state", "gescan.json");
 const ITEMS_PATH = path.join(ROOT, "data", "items", "gescan.json");
 const DELAY_MS = 1100;

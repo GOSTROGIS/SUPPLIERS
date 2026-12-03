@@ -10,7 +10,7 @@ const fs = require("fs");
 const path = require("path");
 const { fetchText, sleep, writeItems } = require("./lib");
 
-const ID = "eb-horsman-son";
+const ID = "e-b-horsman-son";
 const BASE = "https://ebhorsman.com";
 const STATE = path.join(__dirname, "state", "horsman.json");
 const PRIORITY = ["wire", "conduit", "breaker", "loadcentre", "panel", "lighting", "led", "device", "receptacle", "switch", "ev", "charger", "heating", "fuse", "disconnect"];
@@ -55,8 +55,8 @@ function parseCards(html, catUrl) {
   return out;
 }
 
-async function main() {
-  const maxPages = parseInt(process.argv[2] || "60", 10);
+async function run(slice) {
+  const maxPages = slice || 60;
   const state = loadState();
   const cats = await categoryUrls(state);
   const done = new Set(state.done || []);
@@ -87,5 +87,5 @@ async function main() {
   console.log(`horsman: +${added} items (${all.length} total), ${pages} pages this run, ${done.size}/${cats.length} categories done`);
 }
 
-if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });
-module.exports = { ID };
+if (require.main === module) run(parseInt(process.argv[2] || "60", 10)).catch((e) => { console.error(e); process.exit(1); });
+module.exports = { run };
