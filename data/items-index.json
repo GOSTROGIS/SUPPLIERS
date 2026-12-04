@@ -20,6 +20,16 @@
    "count": 2496,
    "file": "data/items/refrigerative-supply-limited-rsl.json",
    "updated": "2026-12-04T04:34:46.415Z"
+  },
+  "grainger-canada": {
+   "count": 288,
+   "file": "data/items/grainger-canada.json",
+   "updated": "2026-12-04T11:10:00.000Z"
+  },
+  "amre-supply": {
+   "count": 55,
+   "file": "data/items/amre-supply.json",
+   "updated": "2026-12-04T11:42:00.000Z"
   }
  }
 }
