@@ -49,7 +49,7 @@ function parseCards(html, catUrl) {
       sku, name: desc || partNo, brand: desc ? desc.split(" ")[0] : "", unit: "ea",
       price: priceM ? parseFloat(priceM[1]) : null,
       currency: "CAD", moq: null, packQty: null,
-      image: imgM ? imgM[1].replace(/&amp;/g, "&") : "", url, category: cat, stock: ""
+      image: imgM && !/placeholder/.test(imgM[1]) ? imgM[1].replace(/&amp;/g, "&").split("?")[0] : null, url, category: cat, stock: ""
     });
   }
   return out;

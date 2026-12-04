@@ -54,11 +54,19 @@ function writeItems(supplierId, items, sourceNote) {
     const key = (it.sku || "") + "|" + (it.url || it.name);
     if (!seen.has(key)) seen.set(key, it);
   }
+  /* Null moq/packQty keys are omitted (the feed renders absent as n/a, same
+     as null) — keeps the big files lean enough to publish via the API. */
+  for (const it of seen.values()) {
+    if (it.moq == null) delete it.moq;
+    if (it.packQty == null) delete it.packQty;
+  }
   const list = [...seen.values()].sort((a, b) => a.name.localeCompare(b.name));
   const fetchedAt = new Date().toISOString();
   const file = { supplier: supplierId, fetchedAt, count: list.length, note: sourceNote || "", items: list };
   const rel = "data/items/" + supplierId + ".json";
-  fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(file, null, 1));
+  /* Items files are written compact (no pretty-print): they grow to tens of
+     thousands of records and must stay pushable through the GitHub API. */
+  fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(file));
   const idxPath = path.join(ROOT, "data/items-index.json");
   let idx = { generated: "", suppliers: {} };
   try { idx = JSON.parse(fs.readFileSync(idxPath, "utf8")); } catch (_e) {}
