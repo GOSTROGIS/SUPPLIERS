@@ -2175,6 +2175,84 @@
    "website": "https://www.whitecapsupply.com",
    "notes": "Construction and industrial supply distributor; acquired Raider Hansen (Cascade Raider Holdings Ltd), closed 2025-06-02; 15 BC branches in 12 cities verified on whitecapsupply.com's own locator 2026-12-04 (whitecap.com directs Canadian customers there); Raider Hansen branches supply mechanical/plumbing and general contracting; ordering is account-based",
    "source": "https://www.whitecapsupply.com/locationfinder"
+  },
+  {
+   "id": "fastenal-canada",
+   "name": "Fastenal Canada",
+   "trades": [
+    "mechanical",
+    "electrical"
+   ],
+   "categories": [
+    "fasteners",
+    "tools & equipment",
+    "safety & PPE",
+    "electrical",
+    "HVAC & refrigeration",
+    "plumbing",
+    "MRO"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "26",
+    "40"
+   ],
+   "hq": "n/a",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Campbell River"
+    },
+    {
+     "city": "Chilliwack"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Dawson Creek"
+    },
+    {
+     "city": "Delta"
+    },
+    {
+     "city": "Duncan"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Port Coquitlam"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-866-829-1564",
+   "website": "https://www.fastenal.ca",
+   "notes": "Industrial supply distributor (700,000+ products); 18 BC branches in 16 cities verified on fastenal.ca's own locator 2026-12-04, each confirmed on its branch detail page; BC branches are fulfillment centres with limited will-call, marked Account Only; branch phones are not published (sign-in only)",
+   "source": "https://www.fastenal.ca/locations"
   }
  ]
 }
