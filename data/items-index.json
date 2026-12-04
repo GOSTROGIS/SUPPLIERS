@@ -7,12 +7,13 @@
    "updated": "2026-12-03T21:22:20.886Z"
   },
   "e-b-horsman-son": {
-   "count": 16398,
+   "count": 20610,
    "file": "data/items/e-b-horsman-son.json",
-   "updated": "2026-12-04T22:09:15.354Z",
+   "updated": "2026-12-04T22:20:39.405Z",
    "files": [
     "data/items/e-b-horsman-son.json",
-    "data/items/e-b-horsman-son-2.json"
+    "data/items/e-b-horsman-son-2.json",
+    "data/items/e-b-horsman-son-3.json"
    ]
   },
   "gescan-division-of-sonepar-canada": {
@@ -36,9 +37,9 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 30793,
+   "count": 32793,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-04T22:08:41.952Z",
+   "updated": "2026-12-04T22:24:34.891Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -59,9 +60,9 @@
    ]
   },
   "texcan-a-sonepar-company": {
-   "count": 2549,
+   "count": 3244,
    "file": "data/items/texcan-a-sonepar-company.json",
-   "updated": "2026-12-04T22:08:32.838Z"
+   "updated": "2026-12-04T22:25:17.180Z"
   }
  }
 }
