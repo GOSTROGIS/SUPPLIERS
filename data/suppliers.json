@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "region": "British Columbia, Canada",
  "about": "Mechanical and electrical suppliers with a verified physical presence in BC. Feeds SlipCurve Estimating via engine/mc-suppliers.js. Researched and verified against company sites and branch locators on 2026-12-03; branch lists are the verified subsets — large nationals may run additional small counters.",
  "suppliers": [
@@ -2112,6 +2112,69 @@
    "website": "https://www.convoy-supply.com",
    "notes": "Building-envelope distributor; 11 BC branches confirmed on its own locations page/brochure; its Fort St. John listing conflicts (own brochure lists it, a directory marks it closed) so it is not counted; ordering is account-based",
    "source": "https://www.convoy-supply.com"
+  },
+  {
+   "id": "white-cap-canada",
+   "name": "White Cap Canada Inc.",
+   "trades": [
+    "general construction"
+   ],
+   "categories": [
+    "concrete accessories & chemicals",
+    "tools & equipment",
+    "building materials",
+    "fasteners",
+    "safety & PPE",
+    "erosion control & waterproofing"
+   ],
+   "divisions": [
+    "03",
+    "07",
+    "31"
+   ],
+   "hq": "n/a",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Delta"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Vancouver"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-800-944-8322",
+   "website": "https://www.whitecapsupply.com",
+   "notes": "Construction and industrial supply distributor; acquired Raider Hansen (Cascade Raider Holdings Ltd), closed 2025-06-02; 15 BC branches in 12 cities verified on whitecapsupply.com's own locator 2026-12-04 (whitecap.com directs Canadian customers there); Raider Hansen branches supply mechanical/plumbing and general contracting; ordering is account-based",
+   "source": "https://www.whitecapsupply.com/locationfinder"
   }
  ]
 }
