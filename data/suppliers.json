@@ -2290,6 +2290,63 @@
    "website": "https://www.flocor.ca",
    "notes": "Pipe, valves and fittings (PVF) distributor; 3 BC locations verified on flocor.ca's own locations page 2026-12-04: Delta Regional Centre (phone shown), Nanaimo and Prince George branches; BC line card adds strut and Victaulic grooved systems; HQ Stoney Creek, ON",
    "source": "https://www.flocor.ca/s/locations"
+  },
+  {
+   "id": "applied-industrial-technologies",
+   "name": "Applied Industrial Technologies",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "bearings",
+    "power transmission",
+    "electric motors",
+    "hydraulics",
+    "pneumatics",
+    "hose & fluid connectors",
+    "seals & O-rings",
+    "tools",
+    "safety products",
+    "lubrication"
+   ],
+   "divisions": [
+    "26",
+    "40"
+   ],
+   "hq": "Cleveland, OH",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Parksville"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Quesnel"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Castlegar"
+    },
+    {
+     "city": "Williams Lake"
+    }
+   ],
+   "phone": "877-279-2799",
+   "website": "https://www.appliedcanada.ca",
+   "notes": "Industrial MRO distributor (bearings, power transmission, motors, hydraulics, pneumatics); 12 BC service-centre listings in 9 cities verified on appliedcanada.ca's own locator 2026-12-04 (site is Cloudflare-gated to automated browsers; read via Gabriel's Chrome); Prince George and Quesnel each show two listings that may be old-vs-new duplicates in the site's own data; no Delta centre (nearest is Surrey); Hypower Surrey shares the Applied Surrey address",
+   "source": "https://www.appliedcanada.ca/store-finder"
   }
  ]
 }
