@@ -8,7 +8,7 @@ directory here and every SlipCurve install sees it on its next open, with no dep
 
 ## Files
 
-- `data/suppliers.json` — the canonical feed (43 suppliers, verified 2026-12-03).
+- `data/suppliers.json` — the canonical feed (52 suppliers, verified 2026-12-03).
 - `data/suppliers.csv` — a flat mirror (one row per supplier) for spreadsheet use and
   for SlipCurve's price-book CSV import.
 
@@ -40,29 +40,6 @@ directory here and every SlipCurve install sees it on its next open, with no dep
   Independent Supply, Westlund, Universal Supply) are separate records on purpose:
   an estimator calls the counter, not the parent.
 
-## Catalogue scrapes (prices)
+## Expansion sweep (2026-12-03, second pass)
 
-`scrapers/` holds one scraper per supplier whose catalogue is publicly
-readable; `data/items/<supplier-id>.json` is what each publishes, and
-`data/items-index.json` maps supplier ids to their items files. SlipCurve
-Estimating reads the index and the items files live (Force Refresh in the
-Suppliers tab re-reads them), landing each product as a `supplierItem`
-with sku, name, brand, unit, price, currency, moq, packQty, image, url,
-category, stock and fetchedAt.
-
-- `ameleco` — full catalogue from public listings (price + stock). Complete.
-- `gescan` — full catalogue with public prices via sitemap + JSON-LD;
-  resumable, advances in slices (`scrapers/state/gescan.json`).
-- `refrigerative-supply-limited-rsl` — Shopify JSON; resumable slices.
-
-Run locally: `node scrapers/run.js <id|all> [slice]`. In GitHub Actions
-("Catalogue scrapes") the same runner advances weekly and on manual
-dispatch, committing results back here.
-
-Prices are recorded exactly as published. Suppliers that gate prices
-behind trade logins (Nedco, Westburne, Wolseley, Graybar, Guillevin,
-EECOL, Texcan, Bartle & Gibson, Master Group, Sinclair, EMCO, Noble BC)
-carry catalogue data only where it is public — their price fields stay
-null rather than guessed.
-
-Missing-data convention: where a supplier does not publish a value (website, phone, brand, MOQ, pack quantity, stock), the record carries **n/a** — never a blank filled by guessing, and never an estimated price. Prices themselves stay numeric or null in the data so estimate math is never handed text.
+Nine more suppliers verified against their own sites/locators and added: Kasa Supply, Gregg Distributors, Motion Canada, Grainger Canada, Viking SupplyNet, Spartan Controls, Wajax, Commercial Lighting Products, Convoy Supply. Of these, only Grainger Canada publishes prices anonymously (bot-protected site; a feed would be browser-harvested). Checked and rejected this pass: Würth Canada (sales reps only, no BC location), Desco, United Refrigeration Canada (Ontario only), Titan Enersave, CD/M2 Lightworks, PS Refrigeration (not wholesalers). Still unverified and NOT in the directory: White Cap Canada, Fastenal Canada, Flocor, Applied Industrial Technologies, E.H. Price (own locators could not be read; BC presence indicated but unconfirmed).

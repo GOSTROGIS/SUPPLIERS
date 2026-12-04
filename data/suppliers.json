@@ -1776,6 +1776,342 @@
    "website": "https://www.wolseleyexpress.com",
    "notes": "Canada's largest plumbing/HVAC-R wholesaler (Ferguson group); phone shown is the Prince George branch",
    "source": "https://www.wolseleyexpress.com"
+  },
+  {
+   "id": "kasa-supply-ltd",
+   "name": "Kasa Supply Ltd",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "plumbing",
+    "HVAC",
+    "heating",
+    "waterworks",
+    "pipe & fittings",
+    "valves",
+    "pumps"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "33"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Richmond"
+    }
+   ],
+   "phone": "604-581-5815",
+   "website": "https://kasasupply.com",
+   "notes": "Plumbing/mechanical wholesaler; no online storefront — informational site only, no published prices; phone shown is the Surrey head office",
+   "source": "https://kasasupply.com/locations/"
+  },
+  {
+   "id": "gregg-distributors-lp",
+   "name": "Gregg Distributors LP",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "hose & fittings",
+    "hydraulics",
+    "pneumatics",
+    "fasteners",
+    "safety & PPE",
+    "tools",
+    "industrial supplies"
+   ],
+   "divisions": [
+    "40"
+   ],
+   "hq": "Edmonton, AB",
+   "locations": [
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Langley"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "604-888-9588",
+   "website": "https://www.greggdistributors.ca",
+   "notes": "Industrial/MRO distributor; full online catalogue with per-branch stock counts but prices are not publicly visible (account/branch ordering); phone shown is the Langley branch",
+   "source": "https://www.greggdistributors.ca"
+  },
+  {
+   "id": "motion-canada",
+   "name": "Motion Canada",
+   "trades": [
+    "mechanical",
+    "electrical"
+   ],
+   "categories": [
+    "bearings",
+    "power transmission",
+    "hose & fittings",
+    "pneumatics",
+    "electrical products",
+    "tools & testing",
+    "material handling"
+   ],
+   "divisions": [
+    "40",
+    "23"
+   ],
+   "hq": "Burnaby, BC",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "604-433-6711",
+   "website": "https://www.motioncanada.ca",
+   "notes": "Industrial/MRO distributor (formerly Motion Industries Canada); Canadian HQ in Burnaby; online storefront for account customers; Prince George branches per place listings tied to motioncanada.ca",
+   "source": "https://www.motioncanada.ca"
+  },
+  {
+   "id": "grainger-canada",
+   "name": "Grainger Canada (Acklands-Grainger)",
+   "trades": [
+    "electrical",
+    "mechanical"
+   ],
+   "categories": [
+    "MRO",
+    "tools",
+    "safety & PPE",
+    "HVAC",
+    "electrical",
+    "plumbing",
+    "material handling"
+   ],
+   "divisions": [
+    "22",
+    "23",
+    "26"
+   ],
+   "hq": "Richmond Hill, ON",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Cranbrook"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kitimat"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "1-888-602-0000",
+   "website": "https://www.grainger.ca",
+   "notes": "Industrial MRO giant; online storefront shows prices without sign-in (verified on a product page 2026-12-03); site is bot-protected, so any price feed would be browser-harvested",
+   "source": "https://punchout.grainger.ca"
+  },
+  {
+   "id": "viking-supplynet",
+   "name": "Viking SupplyNet",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "fire sprinklers",
+    "valves",
+    "fittings",
+    "fire protection systems"
+   ],
+   "divisions": [
+    "21"
+   ],
+   "hq": "Hastings, MI",
+   "locations": [
+    {
+     "city": "Langley"
+    }
+   ],
+   "phone": "604-882-2766",
+   "website": "https://www.supplynet.com",
+   "notes": "Fire-protection distributor (Viking Group); Langley branch serves BC & Yukon; ordering portal is account-only, no public prices",
+   "source": "https://www.vikinggroupinc.com/locations"
+  },
+  {
+   "id": "spartan-controls-ltd",
+   "name": "Spartan Controls Ltd",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "process control",
+    "valves",
+    "instrumentation",
+    "automation",
+    "analyzers"
+   ],
+   "divisions": [
+    "26",
+    "40"
+   ],
+   "hq": "Calgary, AB",
+   "locations": [
+    {
+     "city": "Burnaby"
+    },
+    {
+     "city": "Fort St. John"
+    },
+    {
+     "city": "Kitimat"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "n/a",
+   "website": "https://www.spartancontrols.com",
+   "notes": "Emerson Impact Partner — controls/instrumentation specialty; catalogue online but sales are quote/account-based, no public prices",
+   "source": "https://www.spartancontrols.com/contact-us/"
+  },
+  {
+   "id": "wajax",
+   "name": "Wajax",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "bearings",
+    "power transmission",
+    "hydraulics",
+    "pneumatics",
+    "filtration",
+    "material handling",
+    "instrumentation"
+   ],
+   "divisions": [
+    "40",
+    "23"
+   ],
+   "hq": "Mississauga, ON",
+   "locations": [
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "1-877-469-2529",
+   "website": "https://www.wajax.com",
+   "notes": "Industrial distributor and equipment dealer; Prince George confirmed on wajax.com (further BC branches appear in equipment listings, not own-site verified); catalogue is account-based",
+   "source": "https://www.wajax.com"
+  },
+  {
+   "id": "commercial-lighting-products-ltd",
+   "name": "Commercial Lighting Products Ltd",
+   "trades": [
+    "electrical"
+   ],
+   "categories": [
+    "LED lighting",
+    "lamps & ballasts",
+    "EV charging",
+    "lighting design & retrofit"
+   ],
+   "divisions": [
+    "26"
+   ],
+   "hq": "Delta, BC",
+   "locations": [
+    {
+     "city": "Delta"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-540-4999",
+   "website": "https://www.comlight.com",
+   "notes": "Lighting distributor claiming 5,000+ items and 150+ brands; online catalogue, public prices not seen; phone shown is the Delta head office",
+   "source": "https://www.comlight.com/contact"
+  },
+  {
+   "id": "convoy-supply-ltd",
+   "name": "Convoy Supply Ltd",
+   "trades": [
+    "building envelope"
+   ],
+   "categories": [
+    "roofing",
+    "insulation",
+    "waterproofing",
+    "wall systems & air barriers",
+    "siding",
+    "coatings"
+   ],
+   "divisions": [
+    "07"
+   ],
+   "hq": "Surrey, BC",
+   "locations": [
+    {
+     "city": "Abbotsford"
+    },
+    {
+     "city": "Coquitlam"
+    },
+    {
+     "city": "Courtenay"
+    },
+    {
+     "city": "Kamloops"
+    },
+    {
+     "city": "Kelowna"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Penticton"
+    },
+    {
+     "city": "Prince George"
+    },
+    {
+     "city": "Surrey"
+    },
+    {
+     "city": "Terrace"
+    },
+    {
+     "city": "Victoria"
+    }
+   ],
+   "phone": "604-591-5381",
+   "website": "https://www.convoy-supply.com",
+   "notes": "Building-envelope distributor; 11 BC branches confirmed on its own locations page/brochure; its Fort St. John listing conflicts (own brochure lists it, a directory marks it closed) so it is not counted; ordering is account-based",
+   "source": "https://www.convoy-supply.com"
   }
  ]
 }
