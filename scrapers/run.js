@@ -9,7 +9,13 @@ const SCRAPERS = {
   "gescan": "./gescan",
   "refrigerative-supply-limited-rsl": "./rsl",
   "e-b-horsman-son": "./horsman",
-  "eb-horsman-son": "./horsman"
+  "eb-horsman-son": "./horsman",
+  "guillevin-international": "./guillevin",
+  "guillevin": "./guillevin",
+  "andrew-sheret-limited": "./sheret",
+  "sheret": "./sheret",
+  "texcan-a-sonepar-company": "./texcan",
+  "texcan": "./texcan"
 };
 async function main() {
   const which = process.argv[2] || "all";

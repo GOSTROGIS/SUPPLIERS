@@ -99,4 +99,29 @@ function writeItems(supplierId, items, sourceNote) {
   console.log(supplierId + ": wrote " + list.length + " items -> " + files.join(", "));
   return list.length;
 }
-module.exports = { fetchText, fetchJSON, sleep, unescapeHtml, money, writeItems, ROOT };
+/* loadAllItems(supplierId) — every item currently on disk for a supplier,
+   across ALL part files. Scrapers must load through this, never by reading
+   data/items/<id>.json alone: once a catalogue splits into parts, reading
+   only part 1 and writing back silently destroys the rest. */
+function loadAllItems(supplierId) {
+  const items = [];
+  const seenFiles = new Set();
+  const tryFile = (p) => {
+    if (seenFiles.has(p) || !fs.existsSync(p)) return;
+    seenFiles.add(p);
+    try { const d = JSON.parse(fs.readFileSync(p, "utf8")); for (const it of d.items || []) items.push(it); } catch (_e) {}
+  };
+  try {
+    const idx = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "items-index.json"), "utf8"));
+    const e = idx.suppliers && idx.suppliers[supplierId];
+    if (e && Array.isArray(e.files)) e.files.forEach((f) => tryFile(path.join(ROOT, f)));
+  } catch (_e) {}
+  tryFile(path.join(ROOT, "data", "items", supplierId + ".json"));
+  for (let i = 2; ; i++) {
+    const p = path.join(ROOT, "data", "items", supplierId + "-" + i + ".json");
+    if (!fs.existsSync(p)) break;
+    tryFile(p);
+  }
+  return items;
+}
+module.exports = { fetchText, fetchJSON, sleep, unescapeHtml, money, writeItems, loadAllItems, ROOT };

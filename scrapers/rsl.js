@@ -6,7 +6,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { fetchText, fetchJSON, sleep, writeItems, ROOT } = require("./lib");
+const { fetchText, fetchJSON, sleep, writeItems, loadAllItems, ROOT } = require("./lib");
 
 const ID = "refrigerative-supply-limited-rsl";
 const STATE_PATH = path.join(ROOT, "scrapers", "state", "rsl.json");
@@ -14,7 +14,7 @@ const ITEMS_PATH = path.join(ROOT, "data", "items", ID + ".json");
 
 function loadState() { try { return JSON.parse(fs.readFileSync(STATE_PATH, "utf8")); } catch (_e) { return { done: {} }; } }
 function saveState(s) { fs.mkdirSync(path.dirname(STATE_PATH), { recursive: true }); fs.writeFileSync(STATE_PATH, JSON.stringify(s)); }
-function loadExisting() { try { return JSON.parse(fs.readFileSync(ITEMS_PATH, "utf8")).items || []; } catch (_e) { return []; } }
+function loadExisting() { return loadAllItems(ID); }
 
 async function allHandles() {
   const idx = await fetchText("https://www.rsl.ca/sitemap.xml");

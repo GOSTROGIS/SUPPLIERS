@@ -10,7 +10,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { fetchText, sleep, unescapeHtml, writeItems, ROOT } = require("./lib");
+const { fetchText, sleep, unescapeHtml, writeItems, loadAllItems, ROOT } = require("./lib");
 
 const ID = "gescan-division-of-sonepar-canada";
 const STATE_PATH = path.join(ROOT, "scrapers", "state", "gescan.json");
@@ -24,9 +24,7 @@ function saveState(s) {
   fs.mkdirSync(path.dirname(STATE_PATH), { recursive: true });
   fs.writeFileSync(STATE_PATH, JSON.stringify(s));
 }
-function loadExisting() {
-  try { return JSON.parse(fs.readFileSync(ITEMS_PATH, "utf8")).items || []; } catch (_e) { return []; }
-}
+function loadExisting() { return loadAllItems(ID); }
 /* JZ Electric's work first: panel/service gear, wire, conduit, devices,
    lighting, EV and heat-pump electrical — those shards crawl before
    plumbing-adjacent and specialty categories. */

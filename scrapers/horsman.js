@@ -8,7 +8,7 @@
    (pagination included), JZ-priority categories first. */
 const fs = require("fs");
 const path = require("path");
-const { fetchText, sleep, writeItems } = require("./lib");
+const { fetchText, sleep, writeItems, loadAllItems } = require("./lib");
 
 const ID = "e-b-horsman-son";
 const BASE = "https://ebhorsman.com";
@@ -61,7 +61,7 @@ async function run(slice) {
   const cats = await categoryUrls(state);
   const done = new Set(state.done || []);
   let items = [];
-  try { items = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "items", ID + ".json"), "utf8")).items || []; } catch (e) {}
+  items = loadAllItems(ID);
   const byKey = new Map(items.map((i) => [i.sku + "|" + i.url, i]));
   let pages = 0, added = 0;
   for (const cat of cats) {
