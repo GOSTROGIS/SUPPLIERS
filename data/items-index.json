@@ -22,14 +22,14 @@
    "updated": "2026-12-04T04:34:46.415Z"
   },
   "grainger-canada": {
-   "count": 1404,
+   "count": 2945,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-04T12:22:00.000Z"
+   "updated": "2026-12-04T13:04:00.000Z"
   },
   "amre-supply": {
-   "count": 303,
+   "count": 482,
    "file": "data/items/amre-supply.json",
-   "updated": "2026-12-04T12:21:00.000Z"
+   "updated": "2026-12-04T13:03:00.000Z"
   }
  }
 }
