@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:36:31.801Z",
+ "generated": "2026-12-04",
  "suppliers": {
   "ameleco": {
    "count": 2383,
@@ -7,19 +7,19 @@
    "updated": "2026-12-03T21:22:20.886Z"
   },
   "e-b-horsman-son": {
-   "count": 2196,
+   "count": 7722,
    "file": "data/items/e-b-horsman-son.json",
-   "updated": "2026-12-04T00:30:18.180Z"
+   "updated": "2026-12-04T04:30:02.189Z"
   },
   "gescan-division-of-sonepar-canada": {
-   "count": 323,
+   "count": 1299,
    "file": "data/items/gescan-division-of-sonepar-canada.json",
-   "updated": "2026-12-04T00:22:14.234Z"
+   "updated": "2026-12-04T07:52:10.374Z"
   },
   "refrigerative-supply-limited-rsl": {
-   "count": 524,
+   "count": 2496,
    "file": "data/items/refrigerative-supply-limited-rsl.json",
-   "updated": "2026-12-04T00:36:31.801Z"
+   "updated": "2026-12-04T04:34:46.415Z"
   }
  }
 }

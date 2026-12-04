@@ -93,7 +93,7 @@ async function run(slice) {
       if (it) { items.push(it); ok++; } else failed++;
     } catch (_e) { failed++; }
     state.done[url] = 1;
-    if ((ok + failed) % 50 === 0) { saveState(state); console.log("  …" + (ok + failed) + " processed, " + ok + " items"); }
+    if ((ok + failed) % 50 === 0) { saveState(state); writeItems(ID, items, "Public product pages at gescan.com — JSON-LD price as published (account pricing differs). Resumable sitemap crawl."); console.log("  …" + (ok + failed) + " processed, " + ok + " items"); }
     await sleep(DELAY_MS);
   }
   saveState(state);
