@@ -7,18 +7,18 @@
    "updated": "2026-12-03T21:22:20.886Z"
   },
   "e-b-horsman-son": {
-   "count": 14767,
+   "count": 16398,
    "file": "data/items/e-b-horsman-son.json",
-   "updated": "2026-12-04T20:15:19.496Z",
+   "updated": "2026-12-04T22:09:15.354Z",
    "files": [
     "data/items/e-b-horsman-son.json",
     "data/items/e-b-horsman-son-2.json"
    ]
   },
   "gescan-division-of-sonepar-canada": {
-   "count": 4730,
+   "count": 5296,
    "file": "data/items/gescan-division-of-sonepar-canada.json",
-   "updated": "2026-12-04T21:49:10.126Z"
+   "updated": "2026-12-04T22:04:51.821Z"
   },
   "refrigerative-supply-limited-rsl": {
    "count": 3489,
@@ -26,9 +26,9 @@
    "updated": "2026-12-04T20:14:19.813Z"
   },
   "grainger-canada": {
-   "count": 6725,
+   "count": 7336,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-04T21:50:20.280Z"
+   "updated": "2026-12-04T22:09:31.571Z"
   },
   "amre-supply": {
    "count": 660,
@@ -36,9 +36,9 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 29593,
+   "count": 30793,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-04T21:45:49.943Z",
+   "updated": "2026-12-04T22:08:41.952Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -59,9 +59,9 @@
    ]
   },
   "texcan-a-sonepar-company": {
-   "count": 2154,
+   "count": 2549,
    "file": "data/items/texcan-a-sonepar-company.json",
-   "updated": "2026-12-04T21:39:53.030Z"
+   "updated": "2026-12-04T22:08:32.838Z"
   }
  }
 }
