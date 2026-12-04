@@ -62,19 +62,41 @@ function writeItems(supplierId, items, sourceNote) {
   }
   const list = [...seen.values()].sort((a, b) => a.name.localeCompare(b.name));
   const fetchedAt = new Date().toISOString();
-  const file = { supplier: supplierId, fetchedAt, count: list.length, note: sourceNote || "", items: list };
-  const rel = "data/items/" + supplierId + ".json";
-  /* Items files are written compact (no pretty-print): they grow to tens of
-     thousands of records and must stay pushable through the GitHub API. */
-  fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(file));
+  /* Items files are written compact (no pretty-print) and split into part
+     files of at most ~3.6 MB each: they grow to tens of thousands of records
+     and every part must stay pushable through the GitHub API (whose ceiling
+     sits between 4.2 and 4.9 MB of file content). The index entry carries
+     "files" when there is more than one part; the feed loader merges them. */
+  const MAX_PART = 3600000;
+  const parts = [];
+  let cur = [], curLen = 0;
+  for (const it of list) {
+    const s = JSON.stringify(it).length + 1;
+    if (cur.length && curLen + s > MAX_PART) { parts.push(cur); cur = []; curLen = 0; }
+    cur.push(it); curLen += s;
+  }
+  if (cur.length || !parts.length) parts.push(cur);
+  const files = [];
+  parts.forEach((partItems, i) => {
+    const rel = i === 0 ? "data/items/" + supplierId + ".json" : "data/items/" + supplierId + "-" + (i + 1) + ".json";
+    const file = { supplier: supplierId, fetchedAt, count: list.length, note: sourceNote || "", part: i + 1, parts: parts.length, items: partItems };
+    fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(file));
+    files.push(rel);
+  });
+  for (let i = parts.length + 1; ; i++) {
+    const stale = path.join(ROOT, "data/items/" + supplierId + "-" + i + ".json");
+    if (!fs.existsSync(stale)) break;
+    fs.unlinkSync(stale);
+  }
   const idxPath = path.join(ROOT, "data/items-index.json");
   let idx = { generated: "", suppliers: {} };
   try { idx = JSON.parse(fs.readFileSync(idxPath, "utf8")); } catch (_e) {}
   idx.generated = fetchedAt.slice(0, 10);
   idx.suppliers = idx.suppliers || {};
-  idx.suppliers[supplierId] = { count: list.length, file: rel, updated: fetchedAt };
+  idx.suppliers[supplierId] = { count: list.length, file: files[0], updated: fetchedAt };
+  if (files.length > 1) idx.suppliers[supplierId].files = files;
   fs.writeFileSync(idxPath, JSON.stringify(idx, null, 1));
-  console.log(supplierId + ": wrote " + list.length + " items -> " + rel);
+  console.log(supplierId + ": wrote " + list.length + " items -> " + files.join(", "));
   return list.length;
 }
 module.exports = { fetchText, fetchJSON, sleep, unescapeHtml, money, writeItems, ROOT };
