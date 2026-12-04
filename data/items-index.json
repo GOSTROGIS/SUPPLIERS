@@ -7,19 +7,23 @@
    "updated": "2026-12-03T21:22:20.886Z"
   },
   "e-b-horsman-son": {
-   "count": 10268,
+   "count": 14767,
    "file": "data/items/e-b-horsman-son.json",
-   "updated": "2026-12-04T15:42:28.025Z"
+   "updated": "2026-12-04T20:15:19.496Z",
+   "files": [
+    "data/items/e-b-horsman-son.json",
+    "data/items/e-b-horsman-son-2.json"
+   ]
   },
   "gescan-division-of-sonepar-canada": {
-   "count": 2237,
+   "count": 2718,
    "file": "data/items/gescan-division-of-sonepar-canada.json",
-   "updated": "2026-12-04T15:26:35.129Z"
+   "updated": "2026-12-04T19:52:45.996Z"
   },
   "refrigerative-supply-limited-rsl": {
-   "count": 2989,
+   "count": 3489,
    "file": "data/items/refrigerative-supply-limited-rsl.json",
-   "updated": "2026-12-04T15:30:39.240Z"
+   "updated": "2026-12-04T20:14:19.813Z"
   },
   "grainger-canada": {
    "count": 4695,
