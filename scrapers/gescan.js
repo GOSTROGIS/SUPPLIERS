@@ -38,7 +38,10 @@ function priorityOf(url) {
   return best;
 }
 async function allProductUrls(state) {
-  if (Array.isArray(state.urls) && state.urls.length) return state.urls;
+  /* The URL list is deliberately NOT cached in the state file: 69,643
+     URLs made it 14 MB — unpushable through the API and pure bloat in
+     the repo. Enumeration costs a few minutes per run; state stays
+     small (done marks only) and publishable. */
   const idx = await fetchText("https://www.gescan.com/sitemaps/sitemap.xml");
   const shards = [...idx.matchAll(/<loc>([^<]*productssitemap[^<]*)<\/loc>/g)].map((m) => m[1]);
   const urls = [];
@@ -49,8 +52,6 @@ async function allProductUrls(state) {
   }
   const deduped = [...new Set(urls)];
   deduped.sort((a, b) => priorityOf(a) - priorityOf(b));
-  state.urls = deduped;
-  saveState(state);
   return deduped;
 }
 function parseProduct(html, url) {
