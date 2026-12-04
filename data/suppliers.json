@@ -2253,6 +2253,43 @@
    "website": "https://www.fastenal.ca",
    "notes": "Industrial supply distributor (700,000+ products); 18 BC branches in 16 cities verified on fastenal.ca's own locator 2026-12-04, each confirmed on its branch detail page; BC branches are fulfillment centres with limited will-call, marked Account Only; branch phones are not published (sign-in only)",
    "source": "https://www.fastenal.ca/locations"
+  },
+  {
+   "id": "flocor",
+   "name": "Flocor",
+   "trades": [
+    "mechanical"
+   ],
+   "categories": [
+    "pipe",
+    "valves & actuation",
+    "pipe fittings",
+    "grooved products",
+    "fire protection",
+    "hangers & channel",
+    "waterworks"
+   ],
+   "divisions": [
+    "21",
+    "22",
+    "40"
+   ],
+   "hq": "Stoney Creek, ON",
+   "locations": [
+    {
+     "city": "Delta"
+    },
+    {
+     "city": "Nanaimo"
+    },
+    {
+     "city": "Prince George"
+    }
+   ],
+   "phone": "604-940-1449",
+   "website": "https://www.flocor.ca",
+   "notes": "Pipe, valves and fittings (PVF) distributor; 3 BC locations verified on flocor.ca's own locations page 2026-12-04: Delta Regional Centre (phone shown), Nanaimo and Prince George branches; BC line card adds strut and Victaulic grooved systems; HQ Stoney Creek, ON",
+   "source": "https://www.flocor.ca/s/locations"
   }
  ]
 }
