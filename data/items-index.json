@@ -22,9 +22,9 @@
    "updated": "2026-12-04T22:04:51.821Z"
   },
   "refrigerative-supply-limited-rsl": {
-   "count": 3489,
+   "count": 4989,
    "file": "data/items/refrigerative-supply-limited-rsl.json",
-   "updated": "2026-12-04T20:14:19.813Z"
+   "updated": "2026-12-04T22:31:56.877Z"
   },
   "grainger-canada": {
    "count": 7336,
@@ -39,7 +39,7 @@
   "guillevin-international": {
    "count": 32793,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-04T22:24:34.891Z",
+   "updated": "2026-12-04T22:31:56.811Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -60,9 +60,9 @@
    ]
   },
   "texcan-a-sonepar-company": {
-   "count": 3244,
+   "count": 3544,
    "file": "data/items/texcan-a-sonepar-company.json",
-   "updated": "2026-12-04T22:25:17.180Z"
+   "updated": "2026-12-04T22:32:41.657Z"
   }
  }
 }
