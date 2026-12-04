@@ -26,9 +26,9 @@
    "updated": "2026-12-04T20:14:19.813Z"
   },
   "grainger-canada": {
-   "count": 5187,
+   "count": 5497,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-04T21:09:09.850Z"
+   "updated": "2026-12-04T21:17:22.622Z"
   },
   "amre-supply": {
    "count": 660,
@@ -36,9 +36,9 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 26789,
+   "count": 26989,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-04T21:08:46.700Z",
+   "updated": "2026-12-04T21:16:38.088Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -59,9 +59,9 @@
    ]
   },
   "texcan-a-sonepar-company": {
-   "count": 1160,
+   "count": 1305,
    "file": "data/items/texcan-a-sonepar-company.json",
-   "updated": "2026-12-04T21:08:43.215Z"
+   "updated": "2026-12-04T21:16:03.804Z"
   }
  }
 }
