@@ -14,9 +14,23 @@ const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function fetchText(url, opts = {}) {
-  const resp = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html,application/json,*/*" }, redirect: "follow", ...opts });
-  if (!resp.ok) throw new Error(url + " answered " + resp.status);
-  return resp.text();
+  /* Retry transient answers (406/429/5xx — some storefront WAFs return 406
+     intermittently under crawl pacing) and network errors with backoff, so
+     one hiccup does not abort a whole slice. */
+  let lastErr;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    if (attempt) await sleep(2000 * Math.pow(2, attempt - 1));
+    try {
+      const resp = await fetch(url, { headers: { "User-Agent": UA, "Accept": "text/html,application/json,*/*" }, redirect: "follow", ...opts });
+      if (resp.ok) return resp.text();
+      lastErr = new Error(url + " answered " + resp.status);
+      if (![406, 429, 500, 502, 503, 504].includes(resp.status)) throw lastErr;
+    } catch (e) {
+      lastErr = e;
+      if (e && /^https?:.* answered (4\d\d)$/.test(e.message) && ![406, 429].includes(Number(RegExp.$1))) throw e;
+    }
+  }
+  throw lastErr;
 }
 async function fetchJSON(url, opts = {}) {
   const t = await fetchText(url, opts);

@@ -71,7 +71,9 @@ async function run(slice) {
     while (true) {
       if (pages >= maxPages) { catDone = false; break; }
       const url = p === 1 ? cat : cat + "?p=" + p;
-      const html = await fetchText(url);
+      let html;
+      try { html = await fetchText(url); }
+      catch (e) { console.log("horsman: skipping " + url + " (" + e.message + ")"); catDone = false; break; }
       pages++;
       const cards = parseCards(html, cat);
       if (!cards.length) break;
@@ -80,7 +82,7 @@ async function run(slice) {
       if (!new RegExp("[?&]p=" + (p + 1) + "[\"&]").test(html)) break;
       p++;
     }
-    if (catDone) { done.add(cat); state.done = [...done]; saveState(state); }
+    if (catDone) { done.add(cat); state.done = [...done]; saveState(state); writeItems(ID, [...byKey.values()]); }
   }
   const all = [...byKey.values()];
   writeItems(ID, all);
