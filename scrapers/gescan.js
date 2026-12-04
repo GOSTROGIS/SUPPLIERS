@@ -5,7 +5,7 @@
    name, brand, sku, image and offers.price in CAD, exactly as published.
    The crawl is resumable: scrapers/state/gescan.json records processed
    URLs, each run takes the next slice, and results accumulate into
-   data/items/gescan.json — so scheduled runs walk the whole catalogue
+   data/items/<directory-id>.json — so scheduled runs walk the whole catalogue
    without re-fetching. Delay between pages: 1.1s. */
 "use strict";
 const fs = require("fs");
@@ -14,7 +14,7 @@ const { fetchText, sleep, unescapeHtml, writeItems, ROOT } = require("./lib");
 
 const ID = "gescan-division-of-sonepar-canada";
 const STATE_PATH = path.join(ROOT, "scrapers", "state", "gescan.json");
-const ITEMS_PATH = path.join(ROOT, "data", "items", "gescan.json");
+const ITEMS_PATH = path.join(ROOT, "data", "items", ID + ".json");
 const DELAY_MS = 1100;
 
 function loadState() {
