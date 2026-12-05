@@ -27,9 +27,13 @@
    "updated": "2026-12-04T22:31:56.877Z"
   },
   "grainger-canada": {
-   "count": 10753,
+   "count": 11137,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-04T22:09:31.571Z"
+   "updated": "2026-12-05T00:16:41.157Z",
+   "files": [
+    "data/items/grainger-canada.json",
+    "data/items/grainger-canada-2.json"
+   ]
   },
   "amre-supply": {
    "count": 660,
