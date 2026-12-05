@@ -45,16 +45,18 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 47794,
+   "count": 67810,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-05T00:34:50.168Z",
+   "updated": "2026-12-05T03:36:02.026Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
     "data/items/guillevin-international-3.json",
     "data/items/guillevin-international-4.json",
     "data/items/guillevin-international-5.json",
-    "data/items/guillevin-international-6.json"
+    "data/items/guillevin-international-6.json",
+    "data/items/guillevin-international-7.json",
+    "data/items/guillevin-international-8.json"
    ]
   },
   "andrew-sheret-limited": {
