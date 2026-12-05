@@ -31,9 +31,9 @@
    "updated": "2026-12-05T00:26:02.653Z"
   },
   "grainger-canada": {
-   "count": 12122,
+   "count": 11499,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-05T00:34:49.854Z",
+   "updated": "2026-12-05T00:23:15.099Z",
    "files": [
     "data/items/grainger-canada.json",
     "data/items/grainger-canada-2.json"
@@ -45,14 +45,16 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 32793,
+   "count": 47794,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-04T22:31:56.811Z",
+   "updated": "2026-12-05T00:34:50.168Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
     "data/items/guillevin-international-3.json",
-    "data/items/guillevin-international-4.json"
+    "data/items/guillevin-international-4.json",
+    "data/items/guillevin-international-5.json",
+    "data/items/guillevin-international-6.json"
    ]
   },
   "andrew-sheret-limited": {
