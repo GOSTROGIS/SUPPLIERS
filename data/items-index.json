@@ -7,28 +7,29 @@
    "updated": "2026-12-03T21:22:20.886Z"
   },
   "e-b-horsman-son": {
-   "count": 29366,
+   "count": 36086,
    "file": "data/items/e-b-horsman-son.json",
-   "updated": "2026-12-05T01:39:14.866Z",
+   "updated": "2026-12-05T04:40:10.221Z",
    "files": [
     "data/items/e-b-horsman-son.json",
     "data/items/e-b-horsman-son-2.json",
-    "data/items/e-b-horsman-son-3.json"
+    "data/items/e-b-horsman-son-3.json",
+    "data/items/e-b-horsman-son-4.json"
    ]
   },
   "gescan-division-of-sonepar-canada": {
-   "count": 9788,
+   "count": 11287,
    "file": "data/items/gescan-division-of-sonepar-canada.json",
-   "updated": "2026-12-05T02:36:14.464Z",
+   "updated": "2026-12-05T04:21:22.777Z",
    "files": [
     "data/items/gescan-division-of-sonepar-canada.json",
     "data/items/gescan-division-of-sonepar-canada-2.json"
    ]
   },
   "refrigerative-supply-limited-rsl": {
-   "count": 6489,
+   "count": 7989,
    "file": "data/items/refrigerative-supply-limited-rsl.json",
-   "updated": "2026-12-05T00:26:02.653Z"
+   "updated": "2026-12-05T04:50:50.437Z"
   },
   "grainger-canada": {
    "count": 13219,
@@ -45,9 +46,9 @@
    "updated": "2026-12-04T21:08:31.271Z"
   },
   "guillevin-international": {
-   "count": 67810,
+   "count": 79167,
    "file": "data/items/guillevin-international.json",
-   "updated": "2026-12-05T03:36:02.026Z",
+   "updated": "2026-12-05T04:59:53.222Z",
    "files": [
     "data/items/guillevin-international.json",
     "data/items/guillevin-international-2.json",
@@ -56,7 +57,8 @@
     "data/items/guillevin-international-5.json",
     "data/items/guillevin-international-6.json",
     "data/items/guillevin-international-7.json",
-    "data/items/guillevin-international-8.json"
+    "data/items/guillevin-international-8.json",
+    "data/items/guillevin-international-9.json"
    ]
   },
   "andrew-sheret-limited": {
@@ -77,9 +79,9 @@
    "updated": "2026-12-04T22:32:41.657Z"
   },
   "eecol-electric-a-wesco-company": {
-   "count": 14088,
+   "count": 14268,
    "file": "data/items/eecol-electric-a-wesco-company.json",
-   "updated": "2026-12-05T06:11:10.972Z",
+   "updated": "2026-12-05T06:14:03.764Z",
    "files": [
     "data/items/eecol-electric-a-wesco-company.json",
     "data/items/eecol-electric-a-wesco-company-2.json"
