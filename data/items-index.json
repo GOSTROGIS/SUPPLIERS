@@ -31,9 +31,9 @@
    "updated": "2026-12-05T00:26:02.653Z"
   },
   "grainger-canada": {
-   "count": 12746,
+   "count": 12990,
    "file": "data/items/grainger-canada.json",
-   "updated": "2026-12-05T00:47:17.242Z",
+   "updated": "2026-12-05T01:11:15.894Z",
    "files": [
     "data/items/grainger-canada.json",
     "data/items/grainger-canada-2.json"
